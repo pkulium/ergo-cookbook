@@ -1,0 +1,9 @@
+# Client side: notebooks, data preparation, downloads and the router.
+#   uv venv --python 3.12 && source .venv/bin/activate
+#   uv pip install -r requirements.txt
+# The server and the LoRA training run inside the vLLM image (see container.sh).
+openai
+sentencepiece
+huggingface_hub
+vllm-router>=0.1.17
+jupyter

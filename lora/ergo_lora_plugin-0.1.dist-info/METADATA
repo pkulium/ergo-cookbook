@@ -1,0 +1,4 @@
+Metadata-Version: 2.1
+Name: ergo-lora-plugin
+Version: 0.1
+Summary: Merges an Ergo LoRA adapter into the weights when vLLM loads the model
